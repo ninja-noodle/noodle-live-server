@@ -1,7 +1,7 @@
 {
   "name": "noodle-live-server",
   "version": "1.0.0",
-  "description": "NodeJs Live Server for rendering html pages (similar to Five Server)",
+  "description": "A simple Node.js CLI tool that spins up a local static server.",
   "main": "server.js",
   "bin": {
     "noodle-live-server": "./server.js",
@@ -16,10 +16,12 @@
     "start": "node server.js"
   },
   "keywords": [
-    "liver-server",
+    "live-server",
     "cli",
     "html",
-    "dev-server"
+    "dev-server",
+    "localhost",
+    "static"
   ],
   "author": "ninja-noodle",
   "license": "MIT",
