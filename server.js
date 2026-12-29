@@ -27,8 +27,7 @@ function chooseHTML(htmlList) {
     }
 }
 
-function searchAndRetrieve(directory) {
-    const workingDirectory = directory;
+function searchAndRetrieve(workingDirectory) {
     let files = [];
     let page = null;
 
@@ -50,7 +49,7 @@ function searchAndRetrieve(directory) {
         path.extname(file).toLowerCase() === '.html'
     );
 
-    if (htmlFiles.length == 0) {
+    if (htmlFiles.length === 0) {
         console.error(`Error reading directory (${workingDirectory}); Error: No HTML file inside to render.`);
         return;
     } else if (htmlFiles.length > 1) {
@@ -59,8 +58,7 @@ function searchAndRetrieve(directory) {
         page = htmlFiles[0];
     }
 
-    fullPath = path.join(workingDirectory, page);
-    return fullPath;
+    return path.join(workingDirectory, page);
 }
 
 // ======================================================
@@ -83,6 +81,9 @@ const MIME_TYPES = {
 function main() {
     const rootDir = process.cwd();
     const htmlFilePath = searchAndRetrieve(rootDir);
+    if (!htmlFilePath) {
+        process.exit(1);
+    }
 
     const server = http.createServer((req, res) => {
         const cleanUrl = req.url.split('?')[0];
