@@ -4,8 +4,8 @@
   "description": "A simple Node.js CLI tool that spins up a local static server.",
   "main": "server.js",
   "bin": {
-    "noodle-live-server": "./server.js",
-    "noodle": "./server.js"
+    "noodle-live-server": "server.js",
+    "noodle": "server.js"
   },
   "files": [
     "server.js"
