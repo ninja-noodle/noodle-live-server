@@ -1,11 +1,10 @@
 #!/usr/bin/env node
 
-const readline = require('node:readline/promises');
 const http = require('node:http');
 const fs = require('node:fs');
 const path = require('node:path');
 
-
+// required external package for user input; messy to just pure nodejs with async and await
 const prompt = require('prompt-sync')({ sigint: true });
 
 function chooseHTML(htmlList) {
