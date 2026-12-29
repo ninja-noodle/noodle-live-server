@@ -1,0 +1,27 @@
+{
+  "name": "noodle-live-server",
+  "version": "1.0.0",
+  "description": "NodeJs Live Server for rendering html pages (similar to Five Server)",
+  "main": "server.js",
+  "bin": {
+    "noodle-live-server": "./server.js",
+    "noodle": "./server.js"
+  },
+  "files": [
+    "server.js"
+  ],
+  "scripts": {
+    "test": "echo \"Error: no test specified\" && exit 1",
+    "dev": "node --watch server.js",
+    "start": "node server.js"
+  },
+  "keywords": [
+    "liver-server",
+    "cli",
+    "html",
+    "dev-server"
+  ],
+  "author": "ninja-noodle",
+  "license": "MIT",
+  "type": "commonjs"
+}
