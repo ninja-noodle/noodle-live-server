@@ -15,11 +15,16 @@ A lightweight local server CLI built with Node.js. Run it inside any project fol
 - make sure you have Node.js installed
 - run the command below in your terminal
 ```bash
-npx noodle-live-server
+npm i noodle-live-server
 ```
-*For global installation, run*
+For global installation, run
 ```bash
-npm install -g noodle-live-server
+npm i noodle-live-server
+```
+OR
+download and run once without actually saving to your machine
+```bash
+npx noodle-live-server
 ```
 
 ## Usage
