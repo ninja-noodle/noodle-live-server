@@ -23,5 +23,8 @@
   ],
   "author": "ninja-noodle",
   "license": "MIT",
-  "type": "commonjs"
+  "type": "commonjs",
+  "dependencies": {
+    "prompt-sync": "^4.2.0"
+  }
 }
